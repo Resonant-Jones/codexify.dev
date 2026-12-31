@@ -1039,6 +1039,10 @@ plugin-provided transport settings, enablement, and tool filters are retained.
 is resolved from `PATH`. Missing/incompatible CLI discovery warns in automatic
 mode and is fatal only when `--codex-cli` explicitly requires it.
 
+Optional coding harnesses are separate from Codex MCP discovery. See the
+[MiniMax Code qualification contract](MINIMAX_BACKEND.md) for the local inventory
+and the prerequisites for a future optional backend.
+
 Every `McpServerSpec` retains internal provenance after explicit
 `codexify.config.json.mcpServers` overlays are applied:
 
